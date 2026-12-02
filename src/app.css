@@ -974,10 +974,6 @@ time {
 	margin-top: 0.35rem;
 }
 
-.prose li::marker {
-	color: var(--blue);
-}
-
 .prose strong {
 	color: #fff;
 }
